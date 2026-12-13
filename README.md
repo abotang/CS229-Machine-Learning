@@ -12,11 +12,12 @@
 
 ## 下载与使用
 
-[下载完整学习包](https://github.com/abotang/CS229-Machine-Learning/archive/refs/heads/main.zip) 后解压。请保留下面三个文件的原名，并将它们放在同一文件夹。
+[下载完整学习包](https://github.com/abotang/CS229-Machine-Learning/archive/refs/heads/main.zip) 后解压。请将课件和实验网页放在同一文件夹，保留原文件名。也可以单独[下载 278 页中英对照讲义（PDF）](https://github.com/abotang/CS229-Machine-Learning/raw/refs/heads/main/CS229_Notes_EN_ZH.pdf)。
 
 | 文件 | 使用方式 |
 | --- | --- |
 | [240 页 PowerPoint 课件](./CS229_Machine_Learning_Bilingual_Study_Deck.pptx) | 第 3、4 页为可跳转目录。第 5 至 233 页每页都有自测，详细答案和参考资料在备注页。最后 7 页列出实验操作与预期结果。 |
+| [278 页中英对照讲义](./CS229_Notes_EN_ZH.pdf) | 左侧保留英文原页、公式和图表，右侧逐页中文释译。下载后可用中文目录和书签跳转。 |
 | [28 个离线互动实验](./CS229_Interactive_Labs.html) | 下载后用浏览器打开。先预测，再改一个参数，记录并比较结果。点击“对照讲义”可以搜索 229 页正文，输入 `p26` 可按页码检索。 |
 | [6 个 NumPy 练习](./CS229_Practice.py) | 含五点回归、逻辑回归、异或网络反向传播、K 均值、PCA 和网格价值迭代。程序内置小数据和自检。 |
 
@@ -67,5 +68,7 @@ python CS229_Practice.py --help
 练习使用教学数据，具体数值依赖这里的样本、初始化和训练规则。比较两次实验时，请同时记录改变的参数、固定的条件、原先的预测、实际结果和一种可能的解释。
 
 ## 对照阅读
+
+中英对照 PDF 采用 Tengyu Ma 和 Andrew Ng 的《CS229 Lecture Notes》2026 年 8 月 23 日版。中文为个人学习释译，合并了部分长段落和脚注，未经课程团队审订。PDF 页码比原书印刷页码多 1。课件另有页码，例如学习线性回归时，可将课件第 38–44 页、PDF 第 10–14 页与实验 01、02 对照起来看。
 
 本资料根据原双语学习课件重新编写，按自学顺序组织。它是个人学习材料，与斯坦福大学无隶属关系。可对照 [CS229 课程主页](https://cs229.stanford.edu/) 和 [官方主讲义](https://cs229.stanford.edu/main_notes.pdf) 阅读。数学预备材料包括 [线性代数复习](https://cs229.stanford.edu/section/cs229-linalg.pdf) 与 [概率复习](https://cs229.stanford.edu/section/cs229-prob.pdf)。扩展主题的具体来源见各页备注。
